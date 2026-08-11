@@ -8,7 +8,7 @@ cask "load-toad" do
   homepage "https://github.com/castanedajose242/homebrew-load-toad"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Load Toad.app"
 
