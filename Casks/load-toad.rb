@@ -12,10 +12,10 @@ cask "load-toad" do
 
   app "Load Toad.app"
 
+  zap trash: "~/Library/Preferences/com.josecastaneda.loadtoad.plist"
+
   caveats <<~EOS
     Load Toad is an ad-hoc signed private demo. If macOS blocks it,
     right-click Load Toad in /Applications, choose Open, and confirm.
   EOS
-
-  zap trash: "~/Library/Preferences/com.josecastaneda.loadtoad.plist"
 end
