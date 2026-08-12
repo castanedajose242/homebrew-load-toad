@@ -1,6 +1,6 @@
 cask "load-toad" do
-  version "1.0.0"
-  sha256 "6d9cb3bb90cf34d2abb4d0ac2abf74a7ec0de6d5c0cd203588845c6ae9c78110"
+  version "1.1.0"
+  sha256 "eb9849e6e04cc9bb7da8d114cd0fd6ddcab8b52f3d50b5219d208b1bf35000c7"
 
   url "https://github.com/castanedajose242/homebrew-load-toad/releases/download/v#{version}/Load-Toad-#{version}.zip"
   name "Load Toad"
